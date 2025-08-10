@@ -1,0 +1,31 @@
+<!-- Paragraph click example -->
+<p (click)="evtClick(p1)" #p1>Hey !! How are you doing?</p>
+<p (click)="evtClick(p2)" #p2>Other text</p>
+<p>{{ answer }}</p>
+
+<hr>
+
+<!-- Select food example -->
+<select [(ngModel)]="setValue">
+  <option *ngFor="let item of data; index as i" [value]="i">{{ item }}</option>
+</select>
+<button (click)="evtDecideFood()">Select Food</button>
+<p>Selected Food: {{ data[foodDefaultValue] }}</p>
+
+<hr>
+
+<!-- Table example -->
+<table border="1">
+  <tr>
+    <th *ngFor="let col of columnNames">{{ col }}</th>
+  </tr>
+  <tr *ngFor="let row of data1">
+    <td>{{ row.itemNo }}</td>
+    <td>{{ row.itemName }}</td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- Customer ID -->
+<p>Customer ID: {{ customerId }}</p>

@@ -1,0 +1,112 @@
+ Hello world 
+
+
+
+<app-test-comp></app-test-comp> 
+
+
+<!-- string interpolation {{_________}}-->
+
+
+<h3>AngularBasics</h3>
+
+<h3>Welcome to {{title}}</h3> 
+
+{{ ProjectName }} and {{ title }}
+
+
+{{getCustomerName()}} 
+
+
+<!--property binding  [propername]-->
+<input value="pavithra">
+<input [value]="customerRole"> 
+
+
+
+<input type="text" disabled="true">
+<input [type]="inputType" disabled="true">
+<input [type]="inputType" [disabled]="isDisabled" >
+
+
+
+
+
+<button (click)="btnClick()" 
+ (mouseover)="btnMouseOver($event)"
+ >ClickMe</button> 
+$event
+
+<br>
+
+<br>
+
+<br>
+
+<input type="text"
+  (keyup) = "captureData($event, 'helloworld')"
+  placeholder="Event DAtabinidng - 1">
+ 
+
+
+
+
+
+
+ <br>
+ <br>
+
+<input 
+  type="text"
+  (keyup) = "captureData($event, 'helloworld')"
+  [placeholder]="testvalue"> 
+
+    
+
+
+
+<input type="text" [value]="sName"/>
+
+
+<input type="checkbox" [checked]="isChecked"/>
+
+<select (change)="drpChange()">
+      <option [selected]="selectedValue == 1" value="1">pavithra</option>
+      <option [selected]="selectedValue == 2" value="2">neeru</option>
+      <option [selected]="selectedValue == 3" value="3">Suppu</option>
+</select> 
+
+
+
+ <input 
+ type="text" 
+ [ngModel]="sName"
+ (ngModelChange)="modelChange($event)" />
+
+
+<input type="checkbox"
+ [ngModel]="isChecked" 
+(ngModelChange)="modelChange($event)"/>
+
+
+<select 
+(change)="drpChange()"
+[ngModel]="selectedValue"
+(ngModelChange)="modelChange($event)">
+      <option value="1">pavithra</option>
+      <option value="2">neeru</option>
+      <option value="3">suppu</option>
+</select> 
+
+
+
+
+
+<!-- [(ngModel)]  = [ngModel] + (ngModelChange) -->
+<hr>
+<input type = "text" [(ngModel)] = "xyz">
+
+<br>
+Value is : <span>{{xyz}}</span>
+
+<textarea [value]="xyz"></textarea>
