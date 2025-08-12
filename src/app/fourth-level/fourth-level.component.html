@@ -1,0 +1,15 @@
+<div *ngFor="let number of numbers" style="background-color: red;">
+  {{ number }}
+</div>
+
+<ng-container *ngFor="let number of numbers" style="background-color: red;">
+  {{ number }}
+</ng-container>
+
+<ng-container #container></ng-container>
+
+<ng-template #sampleText let-myName1="myName">
+  <input type="text" placeholder="First Name" [value]="myName1" />
+</ng-template>
+
+<button (click)="btnClick1()">Click Me</button>

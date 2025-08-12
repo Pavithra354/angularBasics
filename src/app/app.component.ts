@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  template: `
+    <h1>Main App</h1>
+    <app-fourth-level></app-fourth-level>
+  `,
+  styles: []
 })
-export class AppComponent {
-  title = 'angularBasics';
-}
+export class AppComponent { }
