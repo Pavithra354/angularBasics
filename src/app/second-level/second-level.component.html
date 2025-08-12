@@ -1,0 +1,20 @@
+<button (click)="changePara()">
+  ClickMe
+</button>
+
+<div [ngClass]="isStatus ? 'para' : 'para1'">
+  Other Division
+</div>
+
+{{ isStatus }}
+
+<!-- Optional ngStyle example -->
+<div [ngStyle]="{
+  'background-color': divColor, 
+  'font-size': divfontSize
+}" 
+(mouseover)="changeColor()" 
+(mouseout)="resetColor()" 
+(click)="otherColor()">
+  {{ divText }}
+</div>

@@ -1,0 +1,14 @@
+p {
+  cursor: pointer;
+  color: darkblue;
+}
+
+table {
+  border-collapse: collapse;
+  width: 50%;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
